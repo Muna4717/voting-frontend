@@ -1,0 +1,173 @@
+/* frontend/src/pages/Register.css */
+.register-container {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 35px 30px;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #f0f4ff, #dbe5ff);
+  box-shadow: 0 15px 35px rgba(0, 123, 255, 0.3);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  border: 1px solid #007BFF;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 28px;
+  font-weight: 800;
+  color: #003b9b;
+  letter-spacing: 1.2px;
+  text-shadow: 1px 1px 2px #b3ccff;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+label {
+  font-weight: 700;
+  color: #1a237e;
+  margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="file"],
+select {
+  padding: 14px 16px;
+  font-size: 16px;
+  border: 2px solid #a3bffa;
+  border-radius: 10px;
+  background-color: #f9fbff;
+  color: #222;
+  font-family: inherit;
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+input[type="file"] {
+  padding: 10px 16px; /* Adjusted padding for file input */
+}
+
+input:focus,
+select:focus {
+  border-color: #0056b3;
+  box-shadow: 0 0 8px #0056b3cc;
+  background-color: #fff;
+  outline: none;
+}
+
+button {
+  padding: 15px;
+  font-size: 17px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #0069d9, #004ea2);
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 6px 14px rgba(0, 86, 179, 0.5);
+  transition: all 0.35s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #004ea2, #003580);
+  box-shadow: 0 8px 18px rgba(0, 61, 128, 0.6);
+}
+
+.error,
+.success {
+  margin-top: 12px;
+  font-weight: 700;
+  text-align: center;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.05);
+}
+
+.error {
+  color: #d93025;
+}
+
+.success {
+  color: #1e7e34;
+}
+
+/* Dropdown Styles */
+.dropdown-container {
+  position: relative;
+  margin-bottom: 0;
+  font-family: inherit;
+}
+
+.modern-dropdown {
+  width: 100%;
+  padding: 14px 16px;
+  padding-right: 2.5rem;
+  font-size: 16px;
+  color: #222;
+  background-color: #f9fbff;
+  border: 2px solid #a3bffa;
+  border-radius: 10px;
+  appearance: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.modern-dropdown:hover {
+  border-color: #a3bffa;
+}
+
+.modern-dropdown:focus {
+  border-color: #0056b3;
+  box-shadow: 0 0 8px #0056b3cc;
+  background-color: #fff;
+}
+
+.dropdown-appear {
+  animation: slideIn 0.3s ease-in-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media screen and (max-width: 500px) {
+  .register-container {
+    margin: 20px;
+    padding: 25px 20px;
+  }
+
+  input[type="file"] {
+    font-size: 14px;
+  }
+}
+/* frontend/src/pages/Register.css */
+.register-container {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 35px 30px;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #f0f4ff, #dbe5ff);
+  box-shadow: 0 15px 35px rgba(0, 123, 255, 0.3);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  border: 1px solid #007BFF;
+}
+
+/* ... rest of the CSS from previous response ... */

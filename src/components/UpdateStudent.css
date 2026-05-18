@@ -1,0 +1,210 @@
+.us-page{
+  max-width: 1120px;
+  margin: 24px auto 40px;
+  padding: 0 16px;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  color:#0f172a;
+}
+
+/* Header */
+.us-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  padding-bottom:12px;
+  margin-bottom:16px;
+  border-bottom:1px dashed #e5e7eb;
+}
+.us-left{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.us-header h2{
+  margin:0;
+  font-size:22px;
+  font-weight:800;
+}
+.us-actions{ display:flex; align-items:center; gap:10px; }
+
+/* Back to Dashboard (brownish-green) */
+.us-btn{
+  appearance:none;
+  border:1px solid #1E3A8A;
+  background:#1E3A8A;
+  color:#fff;
+  padding:10px 14px;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:600;
+}
+.us-btn:hover{ background:#153172; }
+
+/* brownish green variant */
+.us-back{
+  background: linear-gradient(135deg, #6B8E23, #556B2F); /* olive → dark olive */
+  border-color: #556B2F;
+  color: #fff;
+}
+.us-back:hover{
+  background: linear-gradient(135deg, #5f7a1f, #495a27);
+}
+.us-back:focus-visible{
+  outline: 3px solid rgba(107,142,35,.35);
+  outline-offset: 2px;
+}
+
+/* Search */
+.us-search{ position:relative; width:min(460px, 70vw); }
+.us-search input{
+  width:100%;
+  border:1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 10px 36px 10px 12px;
+  font: inherit;
+}
+.us-search input:focus{
+  outline: 3px solid rgba(59,130,246,.25);
+  border-color:#93c5fd;
+}
+.us-search-clear{
+  position:absolute;
+  right:8px; top:50%; transform: translateY(-50%);
+  width:28px; height:28px;
+  border-radius:999px;
+  border:1px solid #e5e7eb;
+  background:#fff;
+  cursor:pointer;
+  font-size:16px;
+  line-height:26px;
+  color:#6b7280;
+}
+.us-search-clear:hover{ background:#f3f4f6; }
+
+/* Meta */
+.us-meta{
+  color:#475569; font-size:14px; margin-bottom:10px;
+}
+
+/* Grid */
+.us-grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap:14px;
+}
+
+/* Card */
+.us-card{
+  border:1px solid #e5e7eb;
+  border-radius:14px;
+  background:#fff;
+  transition: transform .12s ease, box-shadow .12s ease, border-color .12s ease;
+  cursor:pointer;
+}
+.us-card:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(15,23,42,.08);
+  border-color:#d1d5db;
+}
+
+/* Card head */
+.us-card-head{
+  display:grid;
+  grid-template-columns: 56px 1fr; /* SMALL IMAGE */
+  gap:12px;
+  align-items:center;
+  padding:12px;
+  border-bottom:1px dashed #e5e7eb;
+}
+.us-avatar{
+  width:56px; height:56px;
+  border-radius:12px;
+  object-fit: cover;
+  border:1px solid #e5e7eb;
+}
+.us-head-main{ min-width:0; }
+.us-name{
+  margin:0 0 2px 0;
+  font-size:16px;
+  font-weight:800;
+  color:#0f172a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis; /* NEVER hidden by image */
+}
+.us-line{
+  display:flex;
+  gap:6px;
+  font-size:13px;
+  color:#475569;
+  min-width:0;
+}
+.us-label{ color:#64748b; flex:0 0 auto; }
+.us-value{
+  min-width:0;
+  white-space: nowrap;
+  overflow:hidden;
+  text-overflow: ellipsis;
+}
+
+/* Card body */
+.us-card-body{
+  padding:10px 12px 12px;
+  font-size:14px;
+  color:#374151;
+  display:grid;
+  gap:6px;
+}
+.us-kv{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+.us-kv span{ color:#64748b; }
+.us-kv strong{
+  min-width:0;
+  white-space: nowrap;
+  overflow:hidden;
+  text-overflow: ellipsis;
+}
+
+/* Loading / Empty */
+.us-loading, .us-empty{
+  display:grid;
+  place-items:center;
+  border:1px dashed #e5e7eb;
+  border-radius:14px;
+  padding:20px;
+  color:#64748b;
+  background:#fafafa;
+}
+.us-spinner{
+  width:28px; height:28px;
+  border:3px solid #e5e7eb;
+  border-top-color:#1E3A8A;
+  border-radius:999px;
+  animation: us-spin 0.9s linear infinite;
+  margin-bottom:8px;
+}
+@keyframes us-spin { to { transform: rotate(360deg); } }
+
+/* Responsive */
+@media (max-width: 620px){
+  .us-header{
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  .us-left{
+    justify-content: space-between;
+  }
+  .us-actions{
+    justify-content: space-between;
+  }
+}
+@media (max-width: 520px){
+  .us-card-head{ grid-template-columns: 48px 1fr; }
+  .us-avatar{ width:48px; height:48px; }
+}

@@ -1,0 +1,38 @@
+.delete-election-container {
+  max-width: 900px; margin: 0 auto; padding: 24px;
+}
+.header h1 { margin: 0 0 6px; }
+.header p { color: #555; margin: 0 0 16px; }
+.loading { padding: 16px 0; }
+.election-list { display: grid; gap: 12px; }
+.election-card {
+  display: flex; justify-content: space-between; align-items: center;
+  border: 1px solid #e5e7eb; border-radius: 12px; padding: 12px 16px;
+  background: #fff;
+}
+.election-info .title { margin: 0 0 4px; }
+.election-info .meta { display: flex; gap: 12px; color: #666; font-size: 14px; }
+.danger-btn {
+  background: #e11d48; color: #fff; border: none; padding: 8px 14px;
+  border-radius: 8px; cursor: pointer;
+}
+.danger-btn:disabled { opacity: 0.6; cursor: default; }
+
+/* Non-sticky top-left back button */
+.back-top-btn {
+  position: static;           /* scrolls with the page */
+  display: inline-block;
+  margin: 12px 0 8px 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  background: #0dd38a;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.back-top-btn:hover {
+  background: #000;
+}
+
